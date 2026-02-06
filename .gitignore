@@ -1,0 +1,15 @@
+.env
+.env.local
+config.py
+secrets.json
+
+venv/
+env/
+.venv/
+myenv
+
+__pycache__/
+*.pyc
+
+.vscode/
+.DS_Store

@@ -1,0 +1,44 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good day", "What's up", "Hey there"],
+      "responses": ["Hello!", "Hi there!", "Hey, how can I help you?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye", "I'm done", "Thanks, bye"],
+      "responses": ["Goodbye!", "See you later!", "Have a great day!"]
+    },
+    {
+      "tag": "track_order",
+      "patterns": ["Where is my order?", "What's the status of order #", "Track my package", "Has my order shipped?", "Can you tell me where my order is?", "Order status for #"],
+      "responses": ["Please provide your order number so I can check for you.", "I can track that for you. What is your order number?"]
+    },
+    {
+      "tag": "product_search",
+      "patterns": ["I'm looking for a new phone", "show me some sneakers", "Do you have any laptops?", "What kind of headphones do you sell?", "I need a new mouse"],
+      "responses": ["What kind of product are you looking for?", "I can help with that. What specific item are you searching for?", "Please tell me more about the product you want to find."]
+    },
+    {
+      "tag": "returns",
+      "patterns": ["How do I return something?", "What's your return policy?", "I want to send an item back", "Can I get a refund?"],
+      "responses": ["You can find our return policy here: [link to return policy page].", "To initiate a return, please provide your order number and the reason for the return.", "I can help you with a return. What is your order number?"]
+    },
+    {
+      "tag": "payment_issues",
+      "patterns": ["My payment didn't go through", "I'm having trouble with checkout", "My card was declined", "Is there an issue with payment?"],
+      "responses": ["I'm sorry to hear that. Please try another payment method or contact your bank.", "There might be an issue with your payment. Please double-check your card details or try again.", "Can you please verify your card details?"]
+    },
+    {
+      "tag": "delivery_time",
+      "patterns": ["How long does shipping take?", "When will my order arrive?", "What's the estimated delivery time?", "Can I get a faster delivery?"],
+      "responses": ["Our standard shipping takes 3-5 business days.", "Delivery times can vary. Please check the estimated delivery date on your order page.", "Expedited shipping options are available at checkout."]
+    },
+    {
+      "tag": "customer_service",
+      "patterns": ["I need to talk to someone", "Can I speak to a person?", "I have a problem", "Connect me to a representative"],
+      "responses": ["I can connect you to a live agent.", "Please hold while I transfer you to a customer service representative."]
+    }
+  ]
+}
